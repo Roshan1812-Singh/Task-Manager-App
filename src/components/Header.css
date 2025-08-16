@@ -1,0 +1,52 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffffff;
+}
+
+.header .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo img{
+    width: max(4vw, 9px);
+    border-radius: 25px;
+    margin-left: 30px;
+    margin: 10px;
+}
+
+.header .logo h3{
+    margin-left: 10px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.features ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.features ul li{
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.buttons button{
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: 400;
+    color: #e4e1e1;
+    background: linear-gradient(135deg, #4900dc, #7220ba);
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+

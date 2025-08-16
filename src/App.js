@@ -1,24 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+// import logo from './logo.svg';
+import Header from "./components/Header";
+import "./App.css";
+import Sidebar from "./components/Sidebar";
+import Body from "./components/Body";
+import { Provider } from "react-redux";
+import store from "./store";
+import Footer from './components/Footer/Footer'
 
 function App() {
   return (
+    <Provider store={store}>
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <div className="flex">
+        <Sidebar />
+        <Body />
+      </div>
+      <Footer />
     </div>
+    </Provider>
   );
 }
 
